@@ -29,3 +29,5 @@ ghcr.io/davidingplus/nvmixfs-docker-runtime:latest
 ghcr.io/davidingplus/meting-api:latest
 
 ghcr.io/shahidx0x/better-remote-commander/relay:latest
+
+node:24-bookworm-slim
